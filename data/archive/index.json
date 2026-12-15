@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-15",
+      "label": "15/12/2026",
+      "path": "data/archive/2026-12-15.json"
+    },
+    {
       "date": "2026-12-13",
       "label": "13/12/2026",
       "path": "data/archive/2026-12-13.json"
