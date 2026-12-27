@@ -1,0 +1,247 @@
+{
+  "highlights": [
+    {
+      "area": "Marketing",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "Plataformas",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "IA",
+      "article_id": "cab6e5f70f1dcc",
+      "status": "verified_feed"
+    },
+    {
+      "area": "Negócios",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "Creators",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "Brand+Creators",
+      "article_id": "25a1c6a0f11188",
+      "status": "verified_feed"
+    },
+    {
+      "area": "Marcas",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "Local",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "RUN",
+      "article_id": "ca447f50070b33",
+      "status": "verified_feed"
+    },
+    {
+      "area": "Saúde",
+      "article_id": null,
+      "status": "awaiting_source"
+    }
+  ],
+  "edition_date": "2026-12-27",
+  "generated_at": "2026-12-27T17:00:15.230506+00:00",
+  "edition_number": 58,
+  "edition_note": "Até 40 sinais acionáveis no total. A IA pode selecionar menos; não usamos notícias fracas para preencher vagas. Datas e fontes identificadas.",
+  "section_policy": {
+    "edition_cap": 40,
+    "min_per_section": 0,
+    "no_filler": true,
+    "actionable_only": true,
+    "case_windows_days": {
+      "Marcas": 10,
+      "Local": 7,
+      "RUN": 10,
+      "Creators": 7,
+      "Brand+Creators": 10,
+      "Saúde": 7
+    }
+  },
+  "section_counts": {
+    "Marketing": 0,
+    "Plataformas": 0,
+    "IA": 2,
+    "Negócios": 0,
+    "Creators": 0,
+    "Brand+Creators": 2,
+    "Marcas": 0,
+    "Local": 0,
+    "RUN": 1,
+    "Saúde": 0
+  },
+  "articles": [
+    {
+      "id": "cab6e5f70f1dcc",
+      "area": "IA",
+      "category": "IA",
+      "title": "mndr – Espaço de Trabalho de Marketing com IA, Segmentação de Público e Automação de Campanhas - quasa.io",
+      "summary": "mndr – Espaço de Trabalho de Marketing com IA, Segmentação de Público e Automação de Campanhas quasa.io",
+      "source": "quasa.io",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmROWE96NUthMkRVeHdVbEVYTzdVMmRIc19Ic2FRU1FSRFQ3MXVLTWc5NDBCNER0dU1xa0dPRTY0ZEtRYVRQNjBHNTI5QVVRYy1scDFBd0VUSTNzWmhiaml2NnA0QWY0NjByU2dMWW5ETHctRjhPWUNINzRPMWtlWFE2X2xtMlpBNG5jVmpncXlEMnBDb1gw?oc=5",
+      "published_at": "2026-12-25",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 6,
+      "why": "O mndr oferece automação de marketing e segmentação de audiência com IA, o que pode potencializar a personalização e eficiência em campanhas.",
+      "action": "Testar integração do mndr em uma campanha piloto, segmentando audiências específicas; acompanhar métricas de engajamento em anúncios automatizados e comparar com campanhas anteriores sem IA.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "original_title": "mndr – AI Marketing Workspace, Audience Segmentation & Campaign Automation - quasa.io",
+      "original_summary": "mndr – AI Marketing Workspace, Audience Segmentation & Campaign Automation quasa.io",
+      "source_language": "EN",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "25a1c6a0f11188",
+      "area": "Brand+Creators",
+      "category": "Brand+Creators",
+      "title": "Criadores Indianos Testam Meta Muse Video 2 para Reels e Anúncios - Emergent",
+      "summary": "Criadores Indianos Testam Meta Muse Video 2 para Reels e Anúncios Emergent",
+      "source": "Emergent",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RTmQ2a3NmcmFDNUMwdE1qUEV1YjJvWDBtdUUwa3ZES3JCZjhIcXppMGtWQ0hSX0JzZGN3aUlZWHZpWE9MU1liaG1YNzE4ZnA1T2NOY3BOSXFJOTFwRnIxcTdPWnlyQTBGOFFHYkYtSTE?oc=5",
+      "published_at": "2026-12-23",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 5,
+      "why": "Criadores indianos experimentam Meta Muse Video 2 para Reels e anúncios, indicando potencial adoção da ferramenta para conteúdo audiovisual e publicidade.",
+      "action": "Executar testes com Meta Muse Video 2 para criação de Reels focados em públicos indianos; medir alcance e engajamento dos vídeos em comparação a conteúdos tradicionais.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "original_title": "Indian Creators Test Meta Muse Video 2 for Reels and Ads - Emergent",
+      "original_summary": "Indian Creators Test Meta Muse Video 2 for Reels and Ads Emergent",
+      "source_language": "EN",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "ca447f50070b33",
+      "area": "RUN",
+      "category": "RUN",
+      "title": "Litoral do Paraná terá maratona com largada noturna e percurso à beira-mar em 2027 - Banda B",
+      "summary": "Litoral do Paraná terá maratona com largada noturna e percurso à beira-mar em 2027 Banda B",
+      "source": "Banda B",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUFhGWjNWNXVwWVl2SlJQVHI2RHBBbDVOZTJsSzdYTktHa1dQOEp0dlktQ0tjMk0xRENjSnNiQUxsQ2pXSUo0MWstYURFSkZ1TVJYR2hoRkN4a0w4TnZwcWpibXdtcGgyS0IyWGUyN1pXLWkweE1NWDBsWHRVcENOMTlrRFppcEFHcmNkM1g3d2VRYTg2dHVIS3g2S3oyeW91N0lKNXhwa0JKVUtITmx5akhtdUFyN1VNbkt4Vmpwa09vd0tm0gHKAUFVX3lxTE9OZGU2VGc5MDBQY2NFdWNtRVRoMkZSTnBJVExkaF9HZnRCSWtXOW1uVEVCT3NwWWxMeFdWU0JGRlN3N3d5ZjRSLVVBQ2h2TUNCLW1MdDVaNzF2aEdUVXhNMUl1V1NFR0dFenZvbDJpTEFkMk9uNEVUcDQ2Q1ZuV1VKY3hCcFVJNnVLcVNyY3l6TW9FR0FxSnFNanlXNGxCMXpqcEZxV01JU3A1YnJzdGtFaUd2WUdiN3hKdFdsVHlieEUxQkVWT2RDSlE?oc=5",
+      "published_at": "2026-12-24",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 5,
+      "why": "A maratona com largada noturna e percurso à beira-mar no Paraná em 2027 pode atrair corredores e turistas, gerando oportunidades para eventos locais e patrocínios.",
+      "action": "Planejar participação ou patrocínio para a maratona, desenvolver campanhas relacionadas ao evento e monitorar interesse e inscrições antecipadas via canais digitais e mídias sociais.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "source_language": "PT",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "c0f1cde9d1bee2",
+      "area": "IA",
+      "category": "IA",
+      "title": "SocialCTL – Gestão de Mídias Sociais com IA, Criação de Conteúdo e Publicação Automática - quasa.io",
+      "summary": "SocialCTL – Gestão de Mídias Sociais com IA, Criação de Conteúdo e Publicação Automática quasa.io",
+      "source": "quasa.io",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb013REdtaEgtc0s5eDVpUEZpQmI3bjlndmVLeFVjTk0zZU5NMFJYVTN0VVhfV0hVYm8xNWFSemRwb05WdFNuNk1uakZoQ0xyeUN1SXhqeEt1M1NSaFYzV21IUDRJUC1kQ240VUV1YjUwTFNZUkRVRnJVRHF6WHhIWEROdEYzbnR6dUhoLTN1YVFxVFpabmJWTTVBZktUZw?oc=5",
+      "published_at": "2026-12-25",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 5,
+      "why": "SocialCTL oferece gerenciamento e criação de conteúdo em redes sociais com IA, facilitando a publicação automatizada e potencial aumento da frequência e relevância de posts.",
+      "action": "Implantar SocialCTL para automatizar publicações em redes sociais da marca; testar variações de conteúdos criados por IA e acompanhar métricas de engajamento e alcance semanais.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "original_title": "SocialCTL – AI Social Media Management, Content Creation & Automated Publishing - quasa.io",
+      "original_summary": "SocialCTL – AI Social Media Management, Content Creation & Automated Publishing quasa.io",
+      "source_language": "EN",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "66501bf9bde087",
+      "area": "Brand+Creators",
+      "category": "Brand+Creators",
+      "title": "Como Fazer Anúncios Eficazes com UGC: Um Guia para Marcas - Backstage",
+      "summary": "Como Fazer Anúncios Eficazes com UGC: Um Guia para Marcas Backstage",
+      "source": "Backstage",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ21QVmZpTHVYRmhSeW02SHFkOGRJdUdRUi03V21KRTdqTTBVQ29YS3lpOUtLeGVndGRfdy1oblNXQl9KMlh2OTVXd2VIT3lZWmx3eGxVVnVhZWloLS1qcjhETHJKLWRtejhRZUxTem9wRHZrRzliY3NSTm1FZGJTVlVjLWEzZw?oc=5",
+      "published_at": "2026-12-21",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 5,
+      "why": "O guia sobre anúncios UGC (User Generated Content) detalha práticas para marca, o que pode ajudar a criar campanhas mais autênticas e eficazes via conteúdo do usuário.",
+      "action": "Desenvolver uma campanha piloto usando anúncios UGC baseados nas recomendações do guia; avaliar o desempenho por meio de indicadores como CTR e interação em plataformas sociais.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "original_title": "How to Make Effective UGC Ads: A Guide for Brands - Backstage",
+      "original_summary": "How to Make Effective UGC Ads: A Guide for Brands Backstage",
+      "source_language": "EN",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    }
+  ],
+  "virals": [],
+  "ideas": [
+    {
+      "title": "Automatizar segmentação e criação de campanhas Meta e Google Ads com plataforma AI",
+      "project": "Aplicação geral",
+      "description": "Testar a integração de uma ferramenta AI workspace para segmentação de audiência e automação de campanhas, ganhando eficiência operacional e melhor alinhamento de anúncios para brand e e-commerce.",
+      "objective": "Reduzir CAC e aumentar ROAS usando automação de fluxo e segmentação avançada via IA.",
+      "deliverable": "Campanha inicial automatizada e segmentada via AI com dashboard de métricas disponíveis para ajustes.",
+      "metric": "Redução do CAC em 10%, aumento do CTR em 5%, melhoria do ROAS em campanhas piloto.",
+      "steps": [
+        "Analisar funcionalidades da ferramenta mndr (quasa.io) para mapear compatibilidade com Meta Ads e Google Ads.",
+        "Criar segmentos de audiência testando variações, alimentando o AI workspace.",
+        "Automatizar criação de conjuntos de anúncios com criativos personalizados via IA.",
+        "Lançar campanha teste em Meta/Google Ads com monitoramento diário de CTR e CAC.",
+        "Ajustar segmentação e criativos guiado pelo desempenho e aprendizado da plataforma."
+      ],
+      "source_id": "cab6e5f70f1dcc"
+    },
+    {
+      "title": "Criar conteúdo em vídeo com Meta Muse Video 2 para aumentar engajamento em anúncios de corrida MOOV",
+      "project": "MOOV",
+      "description": "Experimentar o uso do Meta Muse Video 2 para criar vídeos personalizados para reels e anúncios, buscando aumentar CTR e retargeting efetivo para eventos de corrida no Brasil.",
+      "objective": "Aumentar CTR em anúncios de corrida via vídeos adaptados para público segmentado no Instagram/Meta.",
+      "deliverable": "Conjunto de 3 a 5 vídeos criados via Meta Muse Video 2 rodando em campanhas A/B.",
+      "metric": "Aumento de CTR mínimo de 20% e redução no custo por lead em 15% dentro dos testes.",
+      "steps": [
+        "Selecionar públicos-alvo para campanhas de eventos e running clubs corregidas no sistema Meta Ads.",
+        "Gerar vídeos dinâmicos via Meta Muse Video 2 com elementos dos percursos e comunidade MOOV.",
+        "Testar versões A/B dos vídeos em anúncios para medição de CTR e custo por registro.",
+        "Coletar dados para otimização de mensagens e formatos visuais semanais.",
+        "Incorporar melhores criativos em campanhas maiores para eventos futuros."
+      ],
+      "source_id": "25a1c6a0f11188"
+    },
+    {
+      "title": "Incorporar gestão de redes sociais e publicação automatizada para a Migo Telemedicina",
+      "project": "Migo Telemedicina",
+      "description": "Testar ferramenta SocialCTL para criação, gerenciamento e publicação automatizada de conteúdo nas redes sociais de Migo, visando melhorar engajamento e geração de leads para planos de saúde corporativos.",
+      "objective": "Reduzir tempo operacional e aumentar frequência e qualidade das publicações para captar clientes empresariais.",
+      "deliverable": "Plano de conteúdo automatizado e publicação executada com relatórios de engajamento.",
+      "metric": "Aumento de 30% no engajamento mensal e melhoria em leads qualificados via redes sociais.",
+      "steps": [
+        "Mapear principais redes e formatos para comunicação ética e institucional da Migo.",
+        "Configurar SocialCTL para criação automatizada de posts com temas de telemedicina e saúde digital.",
+        "Programar calendário de publicações segmentadas e monitorar engajamento em posts.",
+        "Avaliar resposta de leads captados via redes sociais com integração ao CRM.",
+        "Ajustar temas e formatos com maior conversão para escalar campanhas."
+      ],
+      "source_id": "c0f1cde9d1bee2"
+    }
+  ],
+  "opportunity": {
+    "title": "Automação e personalização de campanhas com inteligência artificial em marketing digital",
+    "description": "Ferramentas emergentes como mndr e SocialCTL possibilitam testar fluxos automatizados que unem segmentação profunda, criação de criativos e agendamento, impactando CAC e ROAS. Aproveitar essas tecnologias em campanhas rodadas em Meta, Google Ads e redes sociais pode gerar ganhos imediatos em eficiência e resultados.",
+    "tag": "automação-ia-marketing"
+  },
+  "signal": "Apesar do potencial e práticas em teste global, os casos brasileiros ainda são limitados; medir com rigor a real contribuição da automação e IA para CTR e CAC será fundamental para validação antes de escala.",
+  "display_language": "pt-BR"
+}
