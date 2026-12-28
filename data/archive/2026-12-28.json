@@ -1,0 +1,308 @@
+{
+  "highlights": [
+    {
+      "area": "Marketing",
+      "article_id": "d73a44b66f4fdc",
+      "status": "verified_feed"
+    },
+    {
+      "area": "Plataformas",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "IA",
+      "article_id": "efc5831d76d2e0",
+      "status": "verified_feed"
+    },
+    {
+      "area": "Negócios",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "Creators",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "Brand+Creators",
+      "article_id": "25a1c6a0f11188",
+      "status": "verified_feed"
+    },
+    {
+      "area": "Marcas",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "Local",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "RUN",
+      "article_id": null,
+      "status": "awaiting_source"
+    },
+    {
+      "area": "Saúde",
+      "article_id": "3a9f17748cac80",
+      "status": "verified_feed"
+    }
+  ],
+  "edition_date": "2026-12-28",
+  "generated_at": "2026-12-28T20:55:17.510002+00:00",
+  "edition_number": 59,
+  "edition_note": "Até 40 sinais acionáveis no total. A IA pode selecionar menos; não usamos notícias fracas para preencher vagas. Datas e fontes identificadas.",
+  "section_policy": {
+    "edition_cap": 40,
+    "min_per_section": 0,
+    "no_filler": true,
+    "actionable_only": true,
+    "case_windows_days": {
+      "Marcas": 10,
+      "Local": 7,
+      "RUN": 10,
+      "Creators": 7,
+      "Brand+Creators": 10,
+      "Saúde": 7
+    }
+  },
+  "section_counts": {
+    "Marketing": 1,
+    "Plataformas": 0,
+    "IA": 2,
+    "Negócios": 0,
+    "Creators": 0,
+    "Brand+Creators": 2,
+    "Marcas": 0,
+    "Local": 0,
+    "RUN": 0,
+    "Saúde": 3
+  },
+  "articles": [
+    {
+      "id": "d73a44b66f4fdc",
+      "category": "Marketing",
+      "title": "Guia Google Ads: Como Configurar, Executar e Otimizar Campanhas via @sejournal, @brookeosmundson",
+      "summary": "O Google Ads estará muito diferente em 2027. Saiba como funciona o leilão, quando usar cada tipo de campanha e como definir orçamentos e lances.",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/",
+      "published_at": "2026-12-28",
+      "language": "PT",
+      "area": "Marketing",
+      "editorial_score": 8,
+      "why": "O guia atualizado do Google Ads para 2027 pode impactar operações de marketing ao introduzir novas formas de configurar campanhas e definir orçamentos, o que exige adaptação das equipes para otimização.",
+      "action": "Testar diferentes tipos de campanhas recomendados para 2027 em pequenos grupos, medindo o custo por clique e taxa de conversão para identificar as mais eficazes.",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "original_summary": "Google Ads looks very different in 2027. Learn how the auction works, when to use each campaign type, and how to set budgets and bids. The post Google Ads Guide: How To Set Up, Run, And Optimize Campaigns appeared first on Search Engine Journal .",
+      "original_title": "Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson",
+      "source_language": "EN",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads.webp",
+      "image_origin": "publisher_og"
+    },
+    {
+      "id": "efc5831d76d2e0",
+      "area": "IA",
+      "category": "IA",
+      "title": "Agentes de IA vão além dos chatbots no atendimento - Mundo RH",
+      "summary": "Agentes de IA vão além dos chatbots no atendimento Mundo RH",
+      "source": "Mundo RH",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wUlRCcmhqN3hXdmNCZHFVY1pCQ0JQbkRvdENKWThTSFJRZXlUclVHeXl1S0ctR0tEZDZLQVNJbTVZOXVvYlA5LVhvcWRvdndzamxad2JyS3RuNmYycEhITXVuUy1Yc1A3M001eDkzaWMxdm1kVnRtbDJpeEJRTFnSAYQBQVVfeXFMUF85OU4wbG1YdDFBNGhUOEY0R0tZLW9KazQyYVpISEYwcmVXbzRLb21hSklCRTh5MWxwNWVIYXdBcjNFYWJielBlUFIxSjM5b2lPV3JoVGdreUU1ODNsN2xSWS00U0V0OFlMRG1HdFBNNWZxekh4WXVuMkF1cmJDOGJxZ3ly?oc=5",
+      "published_at": "2026-12-27",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 5,
+      "why": "Agentes de IA além dos chatbots representam novas possibilidades no atendimento, podendo modificar fluxos e interação na experiência do cliente.",
+      "action": "Implementar um agente IA avançado em parte do atendimento, comparar satisfação e tempo médio de resposta com atendimento tradicional, avaliando métricas de engajamento e retenção.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "source_language": "PT",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "25a1c6a0f11188",
+      "area": "Brand+Creators",
+      "category": "Brand+Creators",
+      "title": "Criadores Indianos Testam Meta Muse Video 2 para Reels e Anúncios - Emergent",
+      "summary": "Criadores Indianos Testam Meta Muse Video 2 para Reels e Anúncios Emergent",
+      "source": "Emergent",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RTmQ2a3NmcmFDNUMwdE1qUEV1YjJvWDBtdUUwa3ZES3JCZjhIcXppMGtWQ0hSX0JzZGN3aUlZWHZpWE9MU1liaG1YNzE4ZnA1T2NOY3BOSXFJOTFwRnIxcTdPWnlyQTBGOFFHYkYtSTE?oc=5",
+      "published_at": "2026-12-23",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 5,
+      "why": "Criadores indianos testando o Meta Muse Video 2 para Reels e anúncios indicam potencial para novas formas de conteúdo e formatos publicitários, impactando estratégias de marca.",
+      "action": "Produzir conteúdos com Meta Muse Video 2 para Reels, executar campanhas segmentadas e medir alcance, engajamento e taxa de interação para avaliação do formato.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "original_summary": "Indian Creators Test Meta Muse Video 2 for Reels and Ads Emergent",
+      "original_title": "Indian Creators Test Meta Muse Video 2 for Reels and Ads - Emergent",
+      "source_language": "EN",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "3a9f17748cac80",
+      "area": "Saúde",
+      "category": "Saúde",
+      "title": "NR-1 e saúde mental: a inclusão dos riscos psicossociais no PGR das empresas - Portal Revista Kdea 360",
+      "summary": "NR-1 e saúde mental: a inclusão dos riscos psicossociais no PGR das empresas Portal Revista Kdea 360",
+      "source": "Portal Revista Kdea 360",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdWdtajQ3OGtBUHU1TXJEU3FvSFJVUERudFJwMXREQ2FSZmJLZnBKWDI1TXJ2VXotTXVYbmliR2dDTi00czNNUXNmMmJNcDdURllUS3ZGTmlkTFVYR1dSZ1hsRWdKaVB3N2J3dmNRZDZwZzdONHFubFl2QWxWY0dheG1oenBfQms0OXI5UDRfdVdlOXgtY2FjNXBPUEt2NTl0RGFuMFRUSmUxbGpvWU1Ia1NJenBfVVNUQTNWTw?oc=5",
+      "published_at": "2026-12-22",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 7,
+      "why": "Inclusão dos riscos psicossociais no PGR segundo NR-1 destaca maior atenção à saúde mental nas empresas, influenciando políticas internas de segurança e saúde do trabalho.",
+      "action": "Mapear riscos psicossociais em setores prioritários da empresa, implementar ações preventivas e monitorar indicadores como absenteísmo e satisfação dos colaboradores.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "source_language": "PT",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "1f2aa911e3f4bf",
+      "area": "IA",
+      "category": "IA",
+      "title": "O número de agentes de ciberataque com inteligência artificial chegou a 8.000 - Vietnam.vn",
+      "summary": "O número de agentes de ciberataque com inteligência artificial chegou a 8.000 Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kc0JUN1dTNVRlMUtZZnVwMk1NN1R2SmxHU1UzcWRYdURrcXpVRFR3Z0dkUVZ2VGcwX0RPcndDcUdPUG1lZE1PMVNoYVdxUWNOV1ZZSkM2blBSR3hDdlREMnlmY1Nja3FsdnlCZ0NzR3h1N09uLUpZSE4tUVFMdw?oc=5",
+      "published_at": "2026-12-27",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 5,
+      "why": "O aumento para 8.000 agentes de ciberataque com IA aponta para um cenário mais complexo de ameaças, exigindo reforço nas estratégias de cibersegurança.",
+      "action": "Realizar simulações de ataques com IA e testar respostas dos sistemas de defesa atuais, acompanhando tempo de detecção e mitigação para identificar pontos frágeis.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "original_summary": "O número de agentes de ciberataque com inteligência artificial chegou a 8.000. Vietnam.vn",
+      "original_title": "O número de agentes de ciberataque com inteligência artificial chegou a 8.000. - Vietnam.vn",
+      "source_language": "PT",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "66501bf9bde087",
+      "area": "Brand+Creators",
+      "category": "Brand+Creators",
+      "title": "Como Criar Anúncios UGC Eficazes: Um Guia para Marcas - Backstage",
+      "summary": "Como Criar Anúncios UGC Eficazes: Um Guia para Marcas Backstage",
+      "source": "Backstage",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ21QVmZpTHVYRmhSeW02SHFkOGRJdUdRUi03V21KRTdqTTBVQ29YS3lpOUtLeGVndGRfdy1oblNXQl9KMlh2OTVXd2VIT3lZWmx3eGxVVnVhZWloLS1qcjhETHJKLWRtejhRZUxTem9wRHZrRzliY3NSTm1FZGJTVlVjLWEzZw?oc=5",
+      "published_at": "2026-12-21",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 5,
+      "why": "Guia para criação de anúncios UGC sugere que conteúdos gerados por usuários são valorizados, podendo melhorar conexão da marca com o público.",
+      "action": "Incentivar o envio de conteúdos UGC relacionados à marca, veicular anúncios com esse material segmentado e analisar desempenho pela taxa de cliques e engajamento.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "original_summary": "How to Make Effective UGC Ads: A Guide for Brands Backstage",
+      "original_title": "How to Make Effective UGC Ads: A Guide for Brands - Backstage",
+      "source_language": "EN",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "448b88aa26cc27",
+      "area": "Saúde",
+      "category": "Saúde",
+      "title": "NR-1 e risco psicossocial: Responsabilidade na proteção da saúde mental - Migalhas",
+      "summary": "NR-1 e risco psicossocial: Responsabilidade na proteção da saúde mental Migalhas",
+      "source": "Migalhas",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMHBmaEZjQnozZUlQMDB3aUdSeU45bGtpWFlFZVNlbDhDWVprdzJCRXd2X1hwSmlKZEtNbzdoX05vNUJzWnh6dl9UZENsUlVyT09oSTNGY3B3YWJLN3hJdWpBVHpuc2xvU21penBzU1UwVEdNN0I0YnhyM2JQWlR6SDhWalQ0eG9LbnhldmoxcjdYMWVPdFVac1ZIa1ZPU3dIZWEwbTByQ29yeUJjU1V0TVN3?oc=5",
+      "published_at": "2026-12-22",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 7,
+      "why": "Reconhecimento da NR-1 sobre riscos psicossociais reforça a responsabilidade das empresas na proteção da saúde mental, afetando compliance e políticas internas.",
+      "action": "Revisar o PGR vigente para inclusão dos riscos psicossociais conforme NR-1 e implementar treinamentos focados, monitorando indicadores internos de saúde e satisfação.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "original_summary": "NR-1 e risco psicossocial:Responsabilidade na proteção da saúde mental Migalhas",
+      "original_title": "NR-1 e risco psicossocial:Responsabilidade na proteção da saúde mental - Migalhas",
+      "source_language": "PT",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    },
+    {
+      "id": "8fd23ad45b2fb6",
+      "area": "Saúde",
+      "category": "Saúde",
+      "title": "Saúde mental também é segurança do trabalho: o que a NR-1 exige das empresas - Gerais News",
+      "summary": "Saúde mental também é segurança do trabalho: o que a NR-1 exige das empresas Gerais News",
+      "source": "Gerais News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQblJHVVhIRWc2dXZqM0R3X0JMSlBVRnFFTTJycHd4RzlwaUNIQVhvUnpZWFE2Y0VCSXp3cHk5dkNucVh1akEyMTF3X0NPYmZFWXFPc2ZIeWJYNlpCemhvTloxTjQtQ09JNzhxXzBqM1hzUHAtU3BFVFViTXdoTS1YakFNTjNlY1ZjRGFqUWVxVl9aaFVmRG51eTFSSDNVLTBfOVhvZTVibGZhLWVCVnJNdXcwVQ?oc=5",
+      "published_at": "2026-12-28",
+      "language": "PT",
+      "verification": "Manchete e resumo de feed RSS; sem verificação do artigo integral.",
+      "editorial_score": 6,
+      "why": "A NR-1 vinculando saúde mental à segurança do trabalho destaca a necessidade de ações específicas para conformidade e melhoria do ambiente laboral.",
+      "action": "Aplicar pesquisa interna sobre saúde mental relacionada à rotina de trabalho, desenvolver programa de suporte e acompanhar evolução do clima organizacional e taxa de incidentes.",
+      "analysis_type": "hipotese_estrategica_fundamentada_em_rss",
+      "source_language": "PT",
+      "display_language": "pt-BR",
+      "translation_status": "traduzido_ou_revisado_por_ia"
+    }
+  ],
+  "virals": [],
+  "ideas": [
+    {
+      "title": "Testar campanhas diferenciadas no Google Ads 2027 para e-commerces de corrida",
+      "project": "MOOV",
+      "description": "Com o novo funcionamento do Google Ads em 2027, especialmente a dinâmica de leilão e tipos de campanha, testar campanhas específicas para produtos e serviços ligados a corridas de rua.",
+      "objective": "Avaliar qual tipo de campanha e estratégia de orçamento/bid entrega melhor CTR e ROAS para o público de running no Brasil.",
+      "deliverable": "Relatório comparativo de performance por tipo de campanha e ajuste de orçamento e lance.",
+      "metric": "CTR, CAC, ROAS",
+      "steps": [
+        "Atualizar estrutura das campanhas segundo o novo guia do Google Ads 2027",
+        "Criar ao menos 3 tipos de campanha para teste (pesquisa, display, vídeo)",
+        "Configurar orçamentos e lances conforme recomendações do novo leilão",
+        "Monitorar CTR, CAC e ROAS diariamente para resultados iniciais",
+        "Ajustar conforme aprendizados após 7 dias"
+      ],
+      "source_id": "d73a44b66f4fdc"
+    },
+    {
+      "title": "Integrar NR-1 no programa de saúde mental corporativa com foco em riscos psicossociais",
+      "project": "Migo Telemedicina",
+      "description": "Implementar processos para incluir riscos psicossociais no PGR das empresas clientes conforme NR-1, ampliando a oferta de saúde digital focada em segurança do trabalho mental.",
+      "objective": "Aumentar a aderência das empresas clientes a políticas de proteção da saúde mental e segurança do trabalho, melhorando compliance e satisfação.",
+      "deliverable": "Programa piloto de saúde mental alinhado a NR-1 para clientes corporativos.",
+      "metric": "Número de empresas aderidas, taxas de satisfação, indicadores de risco psicossocial detectados.",
+      "steps": [
+        "Mapear requisitos da NR-1 sobre riscos psicossociais",
+        "Adequar oferta de telemedicina para monitorar e orientar sobre saúde mental na empresa",
+        "Treinar equipe para abordagem integrada de risco psicossocial",
+        "Desenvolver conteúdo educativo para RH e gestores",
+        "Testar com duas empresas piloto para coleta de feedback"
+      ],
+      "source_id": "3a9f17748cac80"
+    },
+    {
+      "title": "Usar Meta Muse Video 2 para criar anúncios Reels UGC para corrida e telemedicina",
+      "project": "Aplicação geral",
+      "description": "Aproveitar a funcionalidade de Meta Muse Video 2 testada por criadores para produzir anúncios em formato Reels focados em UGC para correr e Migo, aumentando engajamento e conversão.",
+      "objective": "Testar se vídeos criados pela IA com técnicas de UGC (conteúdo gerado por usuário) aumentam CTR e reduzem CAC nas campanhas em Instagram e Facebook.",
+      "deliverable": "Banco de vídeos Reels UGC otimizados para anúncios Meta com desempenho comparado.",
+      "metric": "CTR, CAC, taxa de conversão",
+      "steps": [
+        "Selecionar brief para anúncios UGC para MOOV e Migo",
+        "Criação de vídeos curtos usando Meta Muse Video 2",
+        "Lançar campanhas A/B com vídeos tradicionais e Meta Muse Video 2",
+        "Analisar métricas de engajamento e conversão em 7 dias",
+        "Ajustar para escala conforme desempenho"
+      ],
+      "source_id": "25a1c6a0f11188"
+    }
+  ],
+  "opportunity": {
+    "title": "NR-1 com foco em saúde mental para empresas com telemedicina",
+    "description": "A obrigatoriedade da NR-1 de incluir riscos psicossociais no PGR abre oportunidade para Migo ampliar oferta de saúde mental digital para empresas, agregando valor e diferenciando no mercado.",
+    "tag": "saude-mental-corporativa-telemedicina-NR1"
+  },
+  "signal": "Embora a NR-1 já seja oficial, a integração efetiva em programas comerciais de saúde mental via telemedicina ainda está em fase inicial de teste no mercado brasileiro.",
+  "display_language": "pt-BR"
+}
